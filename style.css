@@ -231,4 +231,24 @@ footer {
     .hero h1 {
         font-size: 28px;
     }
+}/* لجعل الصور مرنة */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* استخدام وحدات نسبية و Flexbox كمثال */
+.container {
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* استعلامات الشاشات الصغيرة */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
 }
